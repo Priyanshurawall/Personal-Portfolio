@@ -1,6 +1,7 @@
 #Priyanshu Rawal - Portfolio Website
 A modern, responsive portfolio website showcasing full-stack development skills and projects. Built with clean HTML, CSS, and JavaScript featuring a dark theme, smooth animations, and interactive elements.
-Show Image
+
+
 ✨ Features
 
 Responsive Design - Fully responsive layout that works on all devices
